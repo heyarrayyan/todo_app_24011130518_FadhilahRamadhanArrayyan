@@ -5,7 +5,7 @@ class DatabaseHelper {
  DatabaseHelper._internal();
  static final DatabaseHelper instance = DatabaseHelper._internal();
  static const _dbName = 'todo_app.db';
- static const _dbVersion = 1; // dinaikkan di Langkah B8
+ static const _dbVersion = 2; // dinaikkan di Langkah B8
  Database? _database;
   Future<Database> get database async => _database ??= await _open();
  Future<Database> _open() async {
